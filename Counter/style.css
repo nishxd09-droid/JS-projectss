@@ -1,0 +1,88 @@
+@import url("https://fonts.googleapis.com/css2?family=Sniglet:wght@400;800&display=swap");
+
+body {
+  background: #222;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  margin: 0;
+  font-family: "Sniglet", system-ui;
+  font-weight: 400;
+  font-style: normal;
+}
+
+div {
+  width: 500px;
+  height: 500px;
+  background: lightblue;
+  border-radius: 25px;
+  justify-content: center;
+  align-items: center;
+  display: flex;
+  flex-direction: column;
+}
+
+h1 {
+  color: darkblue;
+  font-size: 50px;
+  margin: 0;
+  position: absolute;
+  top: 190px;
+}
+
+h3 {
+  font-size: 25px;
+  margin: 0;
+  position: absolute;
+  top: 270px;
+}
+
+#count {
+  color: black;
+  font-size: 120px;
+  margin: 0;
+  position: absolute;
+  top: 315px;
+}
+
+button {
+  width: 80px;
+  height: 80px;
+  border: none;
+  border-radius: 100%;
+  cursor: pointer;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border: 3px solid white;
+}
+
+#btn-1 {
+  position: absolute;
+  bottom: 200px;
+  left: 620px;
+  background: red;
+  border: 5px solid #cc0000;
+}
+
+#btn-2 {
+  position: absolute;
+  bottom: 200px;
+  background: blue;
+  border: 5px solid #0000cc;
+}
+
+#btn-3 {
+  position: absolute;
+  bottom: 200px;
+  right: 620px;
+  background: green;
+  border: 5px solid #006400;
+}
+
+img {
+  width: 35px;
+  height: 35px;
+}
+

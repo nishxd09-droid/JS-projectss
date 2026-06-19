@@ -1,0 +1,59 @@
+@import url('https://fonts.googleapis.com/css2?family=Bubblegum+Sans&family=Sniglet:wght@400;800&display=swap');
+
+body{
+  background:#222;
+  height: 100vh;
+  margin: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: "Bubblegum Sans", sans-serif;
+}
+
+.container{
+  width: 300px;
+  height: 300px;
+  background: lightblue;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+  border-radius: 10px;
+  flex-direction: column;
+}
+.box{
+  width: 300px;
+  height: 200px;
+  position: relative;
+  bottom: 10px;
+  border-radius: 10px;
+  border: solid #222;
+}
+
+.color-code{
+  width: 250px;
+  height:40px;
+  background: #333;
+  color: white;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+  bottom: 5px;
+  font-size: 20px;
+  border-radius: 10px;
+}
+
+
+#btn-1{
+  width: 100px;
+  height: 40px;
+  border-radius: 10px;
+}
+
+#btn-2{
+  width: 100px;
+  height: 40px;
+  border-radius: 10px;
+}
+
